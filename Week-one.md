@@ -2,7 +2,8 @@
 # Tasks 
 ## Task 1: 
 ### Code
-### Proof 
+### Proof
+![image](https://github.com/user-attachments/assets/55ab803a-b3fe-494d-9928-04d4bf755adc)
 ## Task 2: 
 ### Code
 ### Proof
