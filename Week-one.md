@@ -7,12 +7,15 @@
 ## Task 2: 
 ### Code
 ### Proof
+![image](https://github.com/user-attachments/assets/633d054a-ad89-4ffc-8877-a7d17f30f846)
 ## Task 3:
 ### Code
 ### Proof 
+![image](https://github.com/user-attachments/assets/0dcb30a0-0345-4dbd-83c9-769e47dba31e)
 ## Task 4:
 ### Code
 ### Proof 
+![image](https://github.com/user-attachments/assets/65712121-a541-4e16-bf73-c9722dd39551)
 ## Task 5:
 ### Code
 ### Proof 
