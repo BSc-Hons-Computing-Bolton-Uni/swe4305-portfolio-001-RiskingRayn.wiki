@@ -31,6 +31,7 @@
 ## Task 8: 
 ### Code
 ### Proof
+![image](https://github.com/user-attachments/assets/6535c431-c1dc-426f-8546-ae023d3470f2)
 ## Task 9: 
 ### Code
 ### Proof
