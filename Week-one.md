@@ -35,3 +35,4 @@
 ## Task 9: 
 ### Code
 ### Proof
+![image](https://github.com/user-attachments/assets/2a0a471b-032b-4596-bba2-f1fccb9fee2c)
