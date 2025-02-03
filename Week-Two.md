@@ -24,6 +24,7 @@
 ## Task 6: 
 ### Code
 ### Proof
+![image](https://github.com/user-attachments/assets/fb40559c-cab7-4e91-a005-8cf3a9319776)
 ![image](https://github.com/user-attachments/assets/f856b3b8-9e6b-4ae1-b411-833df9957832)
 ## Task 7: 
 ### Code
