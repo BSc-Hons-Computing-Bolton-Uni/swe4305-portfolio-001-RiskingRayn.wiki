@@ -7,6 +7,8 @@
 ## Task 2: 
 ### Code
 ### Proof
+![image](https://github.com/user-attachments/assets/d3a30e88-19df-41cb-a647-bd8cf20e8856)
+![image](https://github.com/user-attachments/assets/457245c7-6015-47be-aaa1-d5133068a74b)
 ## Task 3:
 ### Code
 ### Proof 
