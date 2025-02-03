@@ -29,9 +29,7 @@
 ## Task 7: 
 ### Code
 ### Proof
+![image](https://github.com/user-attachments/assets/d2ef93de-5590-4919-8518-ffd0fff4b274)
 ## Task 8: 
-### Code
-### Proof
-## Task 9: 
 ### Code
 ### Proof
