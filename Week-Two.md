@@ -20,6 +20,7 @@
 ## Task 5:
 ### Code
 ### Proof 
+![image](https://github.com/user-attachments/assets/559e3559-4e04-4f8c-9efc-aa78b41e4b88)
 ## Task 6: 
 ### Code
 ### Proof
