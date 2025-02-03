@@ -12,6 +12,7 @@
 ## Task 3:
 ### Code
 ### Proof 
+![image](https://github.com/user-attachments/assets/0e6d8ca0-ff04-41b5-abc6-d1869c7bc19d)
 ## Task 4:
 ### Code
 ### Proof 
