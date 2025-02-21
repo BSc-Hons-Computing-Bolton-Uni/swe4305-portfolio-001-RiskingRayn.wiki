@@ -3,6 +3,7 @@
 ## Task 1: 
 ### Code
 ### Proof 
+![image](https://github.com/user-attachments/assets/39f8b0c5-b27a-4449-b124-575e696fd1b1)
 ## Task 2: 
 ### Code
 ### Proof
