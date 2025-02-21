@@ -31,12 +31,15 @@
 ## Task 8: 
 ### Code
 ### Proof
+![image](https://github.com/user-attachments/assets/f784c368-6eb6-4412-b3b3-1ca57c946579)
 ## Task 9: 
 ### Code
 ### Proof
+![image](https://github.com/user-attachments/assets/7b7f482d-3a5d-4747-bd72-dcd2312fe2d6)
 ## Task 10: 
 ### Code
 ### Proof
+![image](https://github.com/user-attachments/assets/03d1256f-2e26-4f86-94ed-14c645173040)
 ## Task 11: 
 ### Code
 ### Proof
