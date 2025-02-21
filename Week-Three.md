@@ -7,20 +7,22 @@
 ### Code
 ### Proof
 ![image](https://github.com/user-attachments/assets/9e4e6136-96b3-412a-aa74-5349d06c5872)
-
 ![image](https://github.com/user-attachments/assets/d300c0c4-8755-4cdc-9c12-c603789414fb)
 ## Task 3:
 ### Code
 ### Proof 
+![image](https://github.com/user-attachments/assets/84089dcd-5ad9-458d-9a10-853868ea78cc)
 ## Task 4:
 ### Code
 ### Proof 
+![image](https://github.com/user-attachments/assets/e2958237-5449-48e3-8664-9754977f6bf0)
 ## Task 5:
 ### Code
 ### Proof 
 ## Task 6: 
 ### Code
 ### Proof
+![image](https://github.com/user-attachments/assets/e9e02233-0745-44d6-bd1b-443d1e430d12)
 ## Task 7: 
 ### Code
 ### Proof
