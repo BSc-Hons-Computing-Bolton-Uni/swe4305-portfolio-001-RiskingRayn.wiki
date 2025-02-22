@@ -29,9 +29,14 @@
 ## Task 7: 
 ### Code
 ### Proof
+![image](https://github.com/user-attachments/assets/d46aff1e-ebc5-4016-8feb-60e793222d4b)
+![image](https://github.com/user-attachments/assets/842d4aba-0c11-40ed-bc6a-c205ae55379c)
 ## Task 8: 
 ### Code
 ### Proof
+![image](https://github.com/user-attachments/assets/685fdc25-8387-4697-a367-7aed394140d9)
+![image](https://github.com/user-attachments/assets/6075f256-a73f-4659-be64-5278b3b4d442)
+![image](https://github.com/user-attachments/assets/230edd80-fc0b-4126-839c-1518f83e011f)
 ## Task 9: 
 ### Code
 ### Proof
