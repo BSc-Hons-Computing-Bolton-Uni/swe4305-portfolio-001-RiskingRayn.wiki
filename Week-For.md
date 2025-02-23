@@ -41,6 +41,9 @@
 ## Task 9: 
 ### Code
 ### Proof
+![image](https://github.com/user-attachments/assets/6d2ffc35-f41c-4bf7-a6fc-a8c409e3481e)
+![image](https://github.com/user-attachments/assets/1792664a-c6a8-4fdb-b234-dba56f4ac67c)
+![image](https://github.com/user-attachments/assets/83c0020c-a778-43d1-8687-83c1f20b12b2)
 ## Task 10: 
 ### Code
 ### Proof
