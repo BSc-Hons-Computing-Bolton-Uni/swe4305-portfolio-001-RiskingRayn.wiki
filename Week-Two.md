@@ -1,4 +1,5 @@
 [Home](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-RiskingRayn/wiki) 
+[Week3](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-RiskingRayn/wiki/Week-Three)
 # Tasks 
 ## Task 1: 
 ### Extend exercise 6 from Week 1 to output a message if the user is 18 or older.
