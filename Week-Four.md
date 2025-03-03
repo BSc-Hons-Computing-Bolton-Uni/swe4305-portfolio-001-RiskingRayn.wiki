@@ -1,4 +1,5 @@
 [Home](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-RiskingRayn/wiki) 
+[Week5](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-RiskingRayn/wiki/Week-Five)
 # Tasks 
 ## Task 1: 
 ### Building on Week 3, create a Module class with attributes (module) name, (module) code. The  module name and code should be passed into the constructor. 
