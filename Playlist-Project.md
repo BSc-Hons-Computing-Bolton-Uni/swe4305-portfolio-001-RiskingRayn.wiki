@@ -1,5 +1,20 @@
 # Design 
 ## Use Case Diagram 
 ![Blank diagram (1)](https://github.com/user-attachments/assets/011499b7-bbd7-4f90-827f-a0c06c061814)
+| Use Case | Description |
+| --- | --- |
+|Add song| Add song is one of the fetchers that will be displayed from the main men. allowing the user to add a song of there choosing|
+|Add song to library | this is the algorithm that will place the newly added song into the library. |
+|display add song error| this will display an error if the user has already got this song in the library. or in the event of incorrect inputs will ask the user to re-enter there values|
+|check if song already is already in library| this will simply return true or false depending on weather the song is or is not in the library|
+|remove song| this will allow the user to enter the details of a song and remove that song from the library.|
+|display remove error| this will display any error that happens during the removal of a song. for example telling the user that the song they are trying to remove is not in the library|
+|get sorted song list| this will display all the songs in the library in a sorted order of time added.|
+|sort playlist| this is just a check to see if the playlist is sorted. however dose allow extra functionality to be added in the forms of different types of sorts in the future.|
+|Return sorted list| this will just get all the values of the items in the library and return them |
+|get songs with x play count| this proses will get all the songs that have over a user specified play count.|
+|get list of songs with x play count | will get all the songs from the library that have over the specified play count |
+|display songs | will just display the songs with the specified play count or grater.|
+
 ## Class diagram 
 ![Blank board](https://github.com/user-attachments/assets/64b99b33-9f9a-4e96-8142-1905cfa7ac9b)
