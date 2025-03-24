@@ -17,4 +17,6 @@
 |display songs | will just display the songs with the specified play count or grater.|
 
 ## Class diagram 
+![Untitled Diagram drawio (3)](https://github.com/user-attachments/assets/4f1ade4a-ab01-4dc5-bb85-032efcc8b344)
+
 ![Blank board](https://github.com/user-attachments/assets/64b99b33-9f9a-4e96-8142-1905cfa7ac9b)
