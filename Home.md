@@ -4,7 +4,7 @@ this is an overview of my work for my university first year programming assignme
 small weekly java programming tasks. these tasks are simply to demonstrate my progression.  
 ## projects
 small projects that show my capability using java. 
-### Project A
+### [Project A](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-RiskingRayn/wiki/Playlist-Project)
 a song storage project. 
 ### Project B 
 Mark grading system. 
