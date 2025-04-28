@@ -4,3 +4,8 @@ this is an overview of my work for my university first year programming assignme
 small weekly java programming tasks. these tasks are simply to demonstrate my progression.  
 ## projects
 small projects that show my capability using java. 
+### Project A
+a song storage project. 
+### Project B 
+Mark grading system. 
+
