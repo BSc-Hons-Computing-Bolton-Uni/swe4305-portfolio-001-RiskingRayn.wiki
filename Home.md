@@ -6,6 +6,6 @@ small weekly java programming tasks. these tasks are simply to demonstrate my pr
 small projects that show my capability using java. 
 ### [Project A](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-RiskingRayn/wiki/Playlist-Project)
 a song storage project. 
-### Project B 
+### [Project B](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-RiskingRayn/wiki/Marking-System)
 Mark grading system. 
 
