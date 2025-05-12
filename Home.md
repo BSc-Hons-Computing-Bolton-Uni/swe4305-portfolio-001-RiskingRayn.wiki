@@ -13,7 +13,6 @@ The Weakly tasks practically teach all of the fundamental concept's needed to co
 ## projects
 Both of these projects focus on the basics of object oriented programming implemented in a realistic situation. each needing there own individual classes  
 ### [Project A](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-RiskingRayn/wiki/Playlist-Project)
-a song storage project. 
+project A is a small console based playlist modifier and storage system. requiring the creation of classes such as song, playlist and menu. 
 ### [Project B](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-RiskingRayn/wiki/Marking-System)
-Mark grading system. 
-
+Project B is a small console based marking system for a academic establishment that connects marks grades and students to classes. needing classes such as grades module and students.  
