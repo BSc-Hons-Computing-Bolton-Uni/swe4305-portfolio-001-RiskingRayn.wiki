@@ -1,7 +1,7 @@
 
-<div align="center">
+# <div align="center">
 # Object Oriented Programming Portfoli
-</div>
+# </div>
 
 # Content Page 
 this is an overview of my work for my university first year programming assignment. 
