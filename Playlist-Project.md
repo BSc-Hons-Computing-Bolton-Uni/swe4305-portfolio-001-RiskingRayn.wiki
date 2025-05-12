@@ -17,6 +17,14 @@
 |display songs | will just display the songs with the specified play count or grater.|
 
 ## Class diagram 
-![Untitled Diagram drawio (3)](https://github.com/user-attachments/assets/4f1ade4a-ab01-4dc5-bb85-032efcc8b344)
-
+![Untitled Diagram draw.io (3)](https://github.com/user-attachments/assets/4f1ade4a-ab01-4dc5-bb85-032efcc8b344)
+## Playlist
+The Playlist class simply stores the playlist values such as name song count total length and the song list. in addition the class can also manipulate the Playlist object, adding more songs or removing songs.  
+## Song 
+the Song class creates the Song object that has attributes such as name, length and artist name. the only value on the song that can be manipulated after the creation of the object is the play count of the song; this is because unless you are the artist you should not be able to change the song. 
+## Data
+the Data class handles all of the storage for the whole system. Any peace of information that needs to be stored or found this class handles it all. 
+## Menu
+The Menu class is the only class that the user has direct interaction with. It handles all of the errors that could happen as consequence of the usurers inputs 
+## Main
 ![Blank board](https://github.com/user-attachments/assets/64b99b33-9f9a-4e96-8142-1905cfa7ac9b)
