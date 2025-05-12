@@ -1,4 +1,4 @@
-## <div align="center" style="color: green;>
+## <div align="center" style="color: green;">
 ## Object Oriented Programming Portfolio 001
 ## Course code: SWE4305
 ## Student name: James Smith
