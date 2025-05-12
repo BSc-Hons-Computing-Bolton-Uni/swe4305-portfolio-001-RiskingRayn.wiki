@@ -1,6 +1,8 @@
 
 ## <div align="center">
 ## Object Oriented Programming Portfoli
+## SWE4305
+## James Smith
 ## </div>
 
 # Content Page 
