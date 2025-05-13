@@ -32,3 +32,5 @@ The Menu class is the only class that the user has direct interaction with. It h
 ## Main
 the main is just the starting class, this is where the program will start. if there was anything that needed to be done on launch this is where it would happen. however in this case there is nothing that needs to happen on launch. 
 ![Blank board](https://github.com/user-attachments/assets/64b99b33-9f9a-4e96-8142-1905cfa7ac9b)
+# Coding
+# Testing
