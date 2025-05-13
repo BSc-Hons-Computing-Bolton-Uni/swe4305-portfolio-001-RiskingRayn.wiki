@@ -1,6 +1,7 @@
 # <div align="center">
 # Project A
 # </div>
+Project a is a simple playlist project that has songs stored in the playlists, requiring it to have interactions between the two classes. this project dose not have the requirement of storing the data of the classes in a permanent way. however I added an xml file storage system Because I had spere time 
 # Design 
 ## Use Case Diagram 
 ![Blank diagram (1)](https://github.com/user-attachments/assets/011499b7-bbd7-4f90-827f-a0c06c061814)
