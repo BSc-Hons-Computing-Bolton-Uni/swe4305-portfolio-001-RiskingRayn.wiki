@@ -1,3 +1,6 @@
+# <div align="center">
+# Project A
+# </div>
 # Design 
 ## Use Case Diagram 
 ![Blank diagram (1)](https://github.com/user-attachments/assets/011499b7-bbd7-4f90-827f-a0c06c061814)
@@ -27,4 +30,5 @@ the Data class handles all of the storage for the whole system. Any peace of inf
 ## Menu
 The Menu class is the only class that the user has direct interaction with. It handles all of the errors that could happen as consequence of the usurers inputs 
 ## Main
+the main is just the starting class, this is where the program will start. if there was anything that needed to be done on launch this is where it would happen. however in this case there is nothing that needs to happen on launch. 
 ![Blank board](https://github.com/user-attachments/assets/64b99b33-9f9a-4e96-8142-1905cfa7ac9b)
