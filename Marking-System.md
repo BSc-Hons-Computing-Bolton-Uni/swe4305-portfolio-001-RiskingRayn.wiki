@@ -3,6 +3,7 @@
 ## Use case diagram
 ## Class diagram 
 # Testing
+Due to the structure of the code it was not the most appropriate to unit test it. because of this this project has been tested the old fashion way by running through the code peace by peace. 
 ## Test 1 Main Menu
 valid inputs are 1,2,3,4,5. test went as expected with no bugs
 ![image](https://github.com/user-attachments/assets/7de9ce4e-e48d-4762-b4ad-b0229ba431ea)
@@ -62,7 +63,29 @@ retest
 
 now the menu looks good and works as expected. 
 ## Test 7 add grade menu
+this test passes as expected, it did not give any errors and it added the grade to the student. 
+
+![image](https://github.com/user-attachments/assets/3ec9a3ce-d6e2-469e-bb6f-5ff492793d60)
+
+![image](https://github.com/user-attachments/assets/fd2e63bd-5e9f-49da-8dca-d4601460577b)
+
 ## Test 8 edit name menu
+this test passed as expected, it chainged the name of the Student and did not give any bugs. 
+
+![image](https://github.com/user-attachments/assets/ecdcd623-3fbe-488f-8b28-8a3000fec55d)
+![image](https://github.com/user-attachments/assets/347193f4-32f2-423d-8c17-8ea52fbb3881)
+
 ## Test 9 edit age menu
+this test passed as expected, no errors and it changed the age of Bob 
+![image](https://github.com/user-attachments/assets/b5cb0f66-4426-4858-b4e9-8dc550e788b9)
+![image](https://github.com/user-attachments/assets/e6a5e874-c931-4d5d-920a-cfbef9ca75e8)
+
 ## Test 10 enroll student menu
+this test passed as expected, no errors and it enrolled Bob onto the Module.
+![image](https://github.com/user-attachments/assets/4acfe8be-499e-43f3-bec4-62ebdd0a3792)
+![image](https://github.com/user-attachments/assets/93a267f1-93eb-420c-a668-0caf3a94021a)
+
 ## test 11 remove student menu
+there is not much to test for this one as there is no user input. but it dose indeed delete the Student from the ArrayList. 
+
+![image](https://github.com/user-attachments/assets/9ff35374-0084-4f69-bdcb-7b84304f30d1)
