@@ -2,6 +2,10 @@
 # Design
 ## Use case diagram
 ![image](https://github.com/user-attachments/assets/618ba455-fe2c-4a58-880e-4802c3816e02)
+
+| Use Case | Description |
+| --- | --- |
+|
 ## Class diagram 
 ![image](https://github.com/user-attachments/assets/745119ff-f888-46a5-a936-c07d70a5ed46)
 ## class functions.
