@@ -22,8 +22,24 @@
 | --- | --- | --- |
 |Student| getters | the getter are all of the processes that allow the attributes to be retrieved there is one for each attribute.|
 |Student| setters | the setters are all of the processes that allow the attributes to be modified there is one for each attribute.|
-|Student| print all ||
-|Student|||
+|Student| print all | this is a prosses that will just write all of the values of that class to the console.|
+|Student| calculate grade average | this will just return the average mark of that student across all of there modules and grades.|
+|Module| getters | the getter are all of the processes that allow the attributes to be retrieved there is one for each attribute.|
+|Module| setters | the setters are all of the processes that allow the attributes to be modified there is one for each attribute.|
+|Module| print all | this is a prosses that will just write all of the values of that class to the console.|
+|Main| main | the main loop of the program |
+|Menu| Main menu | the starting point for all of the menus. this will work like a home page for a website allowing the user to access any other menu from this page|
+|Menu| get answer string| This prosses is so that all of the error checking for a correct input is done in the correct. this one will check for string inputs. if an incorrect value is entered it will iterate it's self until a correct answer is input. |
+|Menu| get answer integer | This prosses is so that all of the error checking for a correct input is done in the correct. this one will check for integer inputs. if an incorrect value is entered it will iterate it's self until a correct answer is input. |
+|Menu| get answer float | This prosses is so that all of the error checking for a correct input is done in the correct. this one will check for float inputs. if an incorrect value is entered it will iterate it's self until a correct answer is input. |
+|Menu| add new student menu| allows the user to enter all of the relevant inflammation and then adds the student to the students attribute|
+|Menu| add new module menu | this menu will just ask the user for all of the information to create a module and then create it and add it to the moduls attribute |
+|Menu| Inspect student menu| this menu will ask for the name of the student that the user wants to search for. and then it will find the student and print out all of the print all from the student class.|
+|Menu| edit student menu | this menu allows the user to pick how they would like to edit a Student. and then direct them to the correct menu|
+|Menu| check module grades menu | this menu will allow the user to enter the name of a module. then it will get the average of the grades for that module across all student who have grades in that module.|
+|Menu| enrol student menu |this menu will allow the user to enter the name of a student and module. it will then find both the student and module and then enrol the student into the module.|
+|Menu| find student| this is a menu that will find a student so that it doesn't have to be done in all of the menus that need to find a student. |
+|Menu| find module| this is a menu that will find a module so that it doesn't need to be done in all of the other menus separately|
 
 # Testing
 Due to the structure of the code it was not the most appropriate to unit test it. because of this this project has been tested the old fashion way by running through the code peace by peace. 
