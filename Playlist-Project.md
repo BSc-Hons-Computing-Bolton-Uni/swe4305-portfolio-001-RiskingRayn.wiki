@@ -34,6 +34,9 @@ The Menu class is the only class that the user has direct interaction with. It h
 the main is just the starting class, this is where the program will start. if there was anything that needed to be done on launch this is where it would happen. however in this case there is nothing that needs to happen on launch. 
 ![Blank board](https://github.com/user-attachments/assets/64b99b33-9f9a-4e96-8142-1905cfa7ac9b)
 # Coding
+the implementation of this program was support to be a is planned above and it was for a period of time. however it became more and more obvious that storing all the data into an xml file format and then reading it back would be a larger task than initially thought. a fall back file was created that had the same Song and Playlist class and kept allot of the menu, however the fall back file did not have a data class as it did not store to an xml file format. Instead this fall back file stored to two array lists (playlists and songs) that where attributes of the menu class. the functionality of the file was the same just without permanent data storage. eventually this fall back file needed to be used. 
+
+because the original idea did not work out the planning section dose not Mach the program exactly.   
 # Testing
 
 A couple of songs and one playlist have been defined. these where defined in the constructer of the menu class, as seen below
@@ -104,10 +107,12 @@ No Bones
 ![image](https://github.com/user-attachments/assets/2e05ca18-8825-4464-9797-84c28670d1ac)
 
 ## Test 8 remove song from playlist 
-
+this test passed. it did not through an error when an incorrect answer where entered. and when a correct answer was given the song was removed from the playlist.   
 ![image](https://github.com/user-attachments/assets/4c4a1b55-f5ea-49a4-89c6-93c9695ad37b)
 
 ![image](https://github.com/user-attachments/assets/5ca6366c-bd04-46f0-aadf-9b557d4b1bb3)
+
+song removed no Bones. 
 
 ![image](https://github.com/user-attachments/assets/7924d82e-eec1-434f-8236-a33f1f08ad8e)
 
@@ -115,7 +120,7 @@ No Bones
 ## Test 9 add new playlist
 
 ## Test 10 show all songs in playlist
-
+this test passed the playlist is found and all the songs where displayed in full. no errors where given on incorrect input. 
 ![image](https://github.com/user-attachments/assets/e98f11e8-9372-4f96-b69d-06d877e5cfcb)
 
 ![image](https://github.com/user-attachments/assets/0115a639-cd42-4b37-a6fa-a68723489faf)
@@ -129,4 +134,5 @@ there was only one song in the library that had under 59,000,000 this was take m
 
 ![image](https://github.com/user-attachments/assets/2b5e4a5f-dde9-46ce-830c-a40f4f867be8)
 
-
+## Test 12 Sort playlist
+for some reason this functionality was never implemented so that needs to happen before it can be tested. it should not have got to this stage before this was found but apparently it did.  
