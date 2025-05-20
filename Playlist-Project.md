@@ -145,3 +145,14 @@ there was only one song in the library that had under 59,000,000 this was take m
 
 ## Test 12 Sort playlist
 for some reason this functionality was never implemented so that needs to happen before it can be tested. it should not have got to this stage before this was found but apparently it did.  
+
+sort is now there. 
+
+![image](https://github.com/user-attachments/assets/a9360659-cceb-48e8-8d2d-bb6adfa5f7bd)
+
+it functions well giving the playlist ordered alphabetically by song name. and does not through any errors when an unexpected value is input. 
+
+![image](https://github.com/user-attachments/assets/226aa9b0-4cf8-4491-9069-07536f9a20f5)
+
+![image](https://github.com/user-attachments/assets/695cd2d2-9703-44e3-a407-277c99de0a1a)
+
