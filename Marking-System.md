@@ -5,7 +5,16 @@
 
 | Use Case | Description |
 | --- | --- |
-|
+|Main menu | the Main menu functions as the home screen for the user all of the functions will return to this menu when finished. it allows the user to pick witch menu they want to go to next|
+|Add new Student menu| this menu asks the user all of the relevant information that is needed to add a student such as name and age. this menu then will give the relevant information to a function that will create the and add the student to the students list.|
+|Add new module menu| the add new module menu asks the user to enter all of the relevant information to create a module. once the menu has this information it will send it to a method that creates and adds the module to modules.|
+|Inspect student menu| the Inspect student menu will simply as the user to give the name of the student they want the information of. then the menu will call a method that will find and print out all of the relevant information about that student.|
+|check module grades menu| the check module grades menu will as the user to enter the name of a module. After this the a method will be called that will find the module and return it as a class at this, then an average will be calculated for all of the students that take that module. |
+|edit student menu| The edit student menu allows the user to pick different ways that they can edit a student these are remove, edit name, edit age and enrol student. then it will send the user to the appropriate menu|
+|remove student| remove student menu will simply ask for the name of a student and then call a method that will remove the student from the students array list. |
+|edit name menu| the edit name menu will ask the user to enter the current name of the student, find the student, then ask the user for the new name of the student and replace the old one.|
+|edit age menu| the edit age menu will ask for the name of the student, find the student, then ask the user to enter the new age of the student. then the student age will be replaced|
+|Enrol student menu| the enrol student menu will ask the user to enter the name of the student, then call a function to find the student. after this it will ask the user for the name of the module calling a function to find it. finally it will call a function that will add the module to the student.|
 ## Class diagram 
 ![image](https://github.com/user-attachments/assets/745119ff-f888-46a5-a936-c07d70a5ed46)
 ## class functions.
