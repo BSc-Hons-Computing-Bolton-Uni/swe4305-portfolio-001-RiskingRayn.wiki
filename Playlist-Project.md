@@ -36,6 +36,9 @@ the main is just the starting class, this is where the program will start. if th
 # Coding
 # Testing
 
+A couple of songs and one playlist have been defined. these where defined in the constructer of the menu class, as seen below
+![image](https://github.com/user-attachments/assets/dfeb2d65-096f-475f-a75b-8906854d8727)
+
 ## Test 1 Main menu 
 The Main menu successfully dose not brake when an incorrect input is entered and loads the right menu when a correct input is entered. 
 ![image](https://github.com/user-attachments/assets/3a96366e-c575-4435-9366-cbf04527c6eb)
@@ -54,6 +57,15 @@ Showing that the song is added by looking for play count over 1 to show all of t
 ![image](https://github.com/user-attachments/assets/3390aa32-e5f1-42c6-b818-6203afd92ae0)
 
 ## Test 4 add new song to playlist.
+this test did now work even though playlis1 should be a playlist the function could not find it. the find playlist function works the same as the functional find song function so to fix the bug I can compere the two functions. 
+
+![image](https://github.com/user-attachments/assets/c13d4d2b-ab09-4a76-ae5c-8d64065cdef2)
+
+it turns out that the error is that playlist1 was never added to the playlists ArrayList and this is why the find playlist function could not find it.  
+
+![image](https://github.com/user-attachments/assets/dfeb2d65-096f-475f-a75b-8906854d8727)
+![image](https://github.com/user-attachments/assets/9ddd94aa-7488-4e76-a7a5-04330680c08c)
+
 
 ## Test 5 add existing song to playlist. 
 
