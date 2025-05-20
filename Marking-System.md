@@ -17,7 +17,12 @@
 |Enrol student menu| the enrol student menu will ask the user to enter the name of the student, then call a function to find the student. after this it will ask the user for the name of the module calling a function to find it. finally it will call a function that will add the module to the student.|
 ## Class diagram 
 ![image](https://github.com/user-attachments/assets/745119ff-f888-46a5-a936-c07d70a5ed46)
-## class functions.
+## class processes.
+|Class name | Prosses name| Description |
+|Student| getters | |
+|Student| setters | |
+|Student|||
+|Student|||
 
 # Testing
 Due to the structure of the code it was not the most appropriate to unit test it. because of this this project has been tested the old fashion way by running through the code peace by peace. 
