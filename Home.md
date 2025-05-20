@@ -16,3 +16,4 @@ Both of these projects focus on the basics of object oriented programming implem
 project A is a small console based playlist modifier and storage system. requiring the creation of classes such as song, playlist and menu. 
 ### [Project B](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-RiskingRayn/wiki/Marking-System)
 Project B is a small console based marking system for a academic establishment that connects marks grades and students to classes. needing classes such as grades module and students.  
+## (Documentation)[https://drive.google.com/drive/folders/1c1JB1blsZ_y5bon8dJNQB97WUjbj-ZKI?usp=drive_link]
