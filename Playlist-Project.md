@@ -36,7 +36,11 @@ the main is just the starting class, this is where the program will start. if th
 # Coding
 the implementation of this program was support to be a is planned above and it was for a period of time. however it became more and more obvious that storing all the data into an xml file format and then reading it back would be a larger task than initially thought. a fall back file was created that had the same Song and Playlist class and kept allot of the menu, however the fall back file did not have a data class as it did not store to an xml file format. Instead this fall back file stored to two array lists (playlists and songs) that where attributes of the menu class. the functionality of the file was the same just without permanent data storage. eventually this fall back file needed to be used. 
 
-because the original idea did not work out the planning section dose not Mach the program exactly.   
+allot of the problems with storing to xml file resulted from the resources in java for XML file are not intuitive and seem relatively surface level. in addition they always through errors no mater what witch just had to be ignore as the code would function fine even with the error.
+
+because the original idea did not work out the planning section dose not Mach the program exactly. the only differences are the fact that the Data class no longer exists and there for dose not have any connections to any of the other classes. 
+
+in hindsight the basic structure should have been originally planned and more could have been added at a later date if needed. instead of doing it in revers.
 # Testing
 
 A couple of songs and one playlist have been defined. these where defined in the constructer of the menu class, as seen below
