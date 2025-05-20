@@ -41,6 +41,9 @@ allot of the problems with storing to xml file resulted from the resources in ja
 because the original idea did not work out the planning section dose not Mach the program exactly. the only differences are the fact that the Data class no longer exists and there for dose not have any connections to any of the other classes. 
 
 in hindsight the basic structure should have been originally planned and more could have been added at a later date if needed. instead of doing it in revers.
+
+[the file with the video of the code explanation](https://drive.google.com/drive/folders/1c1JB1blsZ_y5bon8dJNQB97WUjbj-ZKI?usp=drive_link)
+
 # Testing
 
 A couple of songs and one playlist have been defined. these where defined in the constructer of the menu class, as seen below
