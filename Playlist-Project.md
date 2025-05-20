@@ -35,3 +35,49 @@ the main is just the starting class, this is where the program will start. if th
 ![Blank board](https://github.com/user-attachments/assets/64b99b33-9f9a-4e96-8142-1905cfa7ac9b)
 # Coding
 # Testing
+
+## Test 1 Main menu 
+The Main menu successfully dose not brake when an incorrect input is entered and loads the right menu when a correct input is entered. 
+![image](https://github.com/user-attachments/assets/3a96366e-c575-4435-9366-cbf04527c6eb)
+
+## Test 2 Add Song Menu
+The add song menu dose not through any errors on an incorrect input. in addition the program functions as expected when entering a correct value. 
+![image](https://github.com/user-attachments/assets/5cb3de0e-4ae6-4bb9-a6cb-1e5efed84283)
+
+## Test 3 add song to library 
+this functions as expected. there are no errors on an incorrect input and on a correct input the song is added to the song list.
+![image](https://github.com/user-attachments/assets/64d2834d-8d93-4e80-8499-78e26acc29fe)
+
+Showing that the song is added by looking for play count over 1 to show all of the songs. it is at the bottom of this list. 
+
+![image](https://github.com/user-attachments/assets/4f3b1288-6002-4629-9c10-4b8c6caed154)
+![image](https://github.com/user-attachments/assets/3390aa32-e5f1-42c6-b818-6203afd92ae0)
+
+## Test 4 add new song to playlist.
+
+## Test 5 add existing song to playlist. 
+
+## Test 6 remove song menu 
+
+## Test 7 remove song from library 
+
+## Test 8 remove song from playlist 
+
+## Test 9 add new playlist
+
+## Test 10 show all songs in playlist
+
+![image](https://github.com/user-attachments/assets/e98f11e8-9372-4f96-b69d-06d877e5cfcb)
+
+![image](https://github.com/user-attachments/assets/0115a639-cd42-4b37-a6fa-a68723489faf)
+
+## Test 11 show all songs above play count.
+no errors where throne when an incorrect value was entered and the code continued as it should when the correct value was input.  
+
+![image](https://github.com/user-attachments/assets/5dce89b8-30c6-4d3c-b0e2-650ec14ede0c)
+
+there was only one song in the library that had under 59,000,000 this was take me to the beach by Imagen Dragons. there for it should not show on this test and it did not, so the code functions as expected.  
+
+![image](https://github.com/user-attachments/assets/2b5e4a5f-dde9-46ce-830c-a40f4f867be8)
+
+
