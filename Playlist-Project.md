@@ -81,20 +81,28 @@ removed the problem.
 ![image](https://github.com/user-attachments/assets/e6df0ce4-5737-47c2-8ba0-b9e4b4210dfb)
 
 ## Test 6 remove song menu 
-test passed no unexpected errors throne when unexpected values where entered, and it passed to the right menu. there is a small display problem with the second option having a space at the start that needs to be fixed. 
+test passed no unexpected errors throne when unexpected values where entered, and it passed to the right menu. there is a small display problem with the 
+second option having a space at the start that needs to be fixed. 
+
 ![image](https://github.com/user-attachments/assets/061aa398-43f5-4faa-996b-065bd8fdfb6d)
+
 fixed display problem. 
+
 ![image](https://github.com/user-attachments/assets/eebe693d-d803-4497-b97b-b14c34ca036b)
 
 
 ## Test 7 remove song from library 
 
 test passed functions as expected. the user was notified when an incorrect value was entered. and Bones was removed from the song library 
+
 ![image](https://github.com/user-attachments/assets/0e724688-766e-4d12-b66b-afd03045d6c1)
 
 ![image](https://github.com/user-attachments/assets/2fffabbb-2255-4a41-a690-cb8a76a1e121)
+
 No Bones 
+
 ![image](https://github.com/user-attachments/assets/2e05ca18-8825-4464-9797-84c28670d1ac)
+
 
 ## Test 8 remove song from playlist 
 
