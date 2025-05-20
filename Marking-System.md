@@ -40,7 +40,9 @@
 |Menu| enrol student menu |this menu will allow the user to enter the name of a student and module. it will then find both the student and module and then enrol the student into the module.|
 |Menu| find student| this is a menu that will find a student so that it doesn't have to be done in all of the menus that need to find a student. |
 |Menu| find module| this is a menu that will find a module so that it doesn't need to be done in all of the other menus separately|
-
+# Coding
+the programming for this project went allot smother than Project A. the majority of this code was done in one days worth of work. the code function properly and no way to brake it was found. there is a more detailed explanation in the folder linked below. 
+[link to the file with the code explanation video in](https://drive.google.com/drive/folders/1c1JB1blsZ_y5bon8dJNQB97WUjbj-ZKI?usp=drive_link)
 # Testing
 Due to the structure of the code it was not the most appropriate to unit test it. because of this this project has been tested the old fashion way by running through the code peace by peace. 
 ## Test 1 Main Menu
