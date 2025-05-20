@@ -118,6 +118,11 @@ song removed no Bones.
 
 
 ## Test 9 add new playlist
+this function works as intended with the small bug of the name of the playlist and the word "has" not having a space between them. Other than that the playlist is added successfully and you can add songs to it.  
+
+![image](https://github.com/user-attachments/assets/b2d2b529-a686-40aa-89f6-86db28b292da)
+
+![image](https://github.com/user-attachments/assets/e1539478-5cce-46a1-b824-e0727c810850)
 
 ## Test 10 show all songs in playlist
 this test passed the playlist is found and all the songs where displayed in full. no errors where given on incorrect input. 
