@@ -18,10 +18,11 @@
 ## Class diagram 
 ![image](https://github.com/user-attachments/assets/745119ff-f888-46a5-a936-c07d70a5ed46)
 ## class processes.
-|Class name | Prosses name| Description |
-|Student| getters | |
-|Student| setters | |
-|Student|||
+|Class name | Process name| Description |
+| --- | --- | --- |
+|Student| getters | the getter are all of the processes that allow the attributes to be retrieved there is one for each attribute.|
+|Student| setters | the setters are all of the processes that allow the attributes to be modified there is one for each attribute.|
+|Student| print all ||
 |Student|||
 
 # Testing
