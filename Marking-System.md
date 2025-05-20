@@ -1,7 +1,11 @@
 # Marking System
 # Design
 ## Use case diagram
+![image](https://github.com/user-attachments/assets/618ba455-fe2c-4a58-880e-4802c3816e02)
 ## Class diagram 
+![image](https://github.com/user-attachments/assets/745119ff-f888-46a5-a936-c07d70a5ed46)
+## class functions.
+
 # Testing
 Due to the structure of the code it was not the most appropriate to unit test it. because of this this project has been tested the old fashion way by running through the code peace by peace. 
 ## Test 1 Main Menu
