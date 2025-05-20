@@ -103,8 +103,14 @@ No Bones
 
 ![image](https://github.com/user-attachments/assets/2e05ca18-8825-4464-9797-84c28670d1ac)
 
-
 ## Test 8 remove song from playlist 
+
+![image](https://github.com/user-attachments/assets/4c4a1b55-f5ea-49a4-89c6-93c9695ad37b)
+
+![image](https://github.com/user-attachments/assets/5ca6366c-bd04-46f0-aadf-9b557d4b1bb3)
+
+![image](https://github.com/user-attachments/assets/7924d82e-eec1-434f-8236-a33f1f08ad8e)
+
 
 ## Test 9 add new playlist
 
